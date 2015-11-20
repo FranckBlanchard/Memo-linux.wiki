@@ -1,4 +1,4 @@
-# Bienvenue sur le wikide Memo-linux !
+# Bienvenue sur le wiki de Memo-linux !
 
 ## Présentation 
 Le but de ce projet est de réaliser un memo des commandes usuels de **Linux**, consultable sur différents formats de média.
