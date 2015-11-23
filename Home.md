@@ -2,7 +2,8 @@
 
 ## Présentation 
 Le but de ce projet est de réaliser un memo des commandes usuels de **Linux**, consultable sur différents formats de média.
-Les médias envisagés sont 
+
+Les médias envisagés sont: 
 
 1. html
 2. pdf
