@@ -13,8 +13,6 @@ Les médias envisagés sont:
 Ces documents ne sont que des aides mémoires, ils ne remplacent pas la documentation. 
 D'autres aides mémoires existent, mais sous formes d'articles de blog ou autre site internet, et ne sont pas forcément facile a consulter hors ligne.
 
-## Nouvelles
-
 Franck Blanchard
 
 
